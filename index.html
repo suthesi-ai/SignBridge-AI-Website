@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071321">
+  <meta name="description" content="SignBridge-AI uses computer vision and machine learning to recognize Indian Sign Language and make communication more accessible.">
+  <title>SignBridge-AI — Communication, understood</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="SignBridge-AI home"><span class="brand-mark" aria-hidden="true">S<span>+</span></span><span>SignBridge<span class="brand-ai">-AI</span></span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu"><span></span><span></span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a><a href="#features">Features</a><a href="#workflow">How it works</a><a href="#gallery">Gallery</a>
+        <a class="nav-cta" href="https://github.com/suthesi-ai/SignBridge-AI" target="_blank" rel="noreferrer">View project <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero section" id="home">
+      <div class="hero-grid wrap">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="pulse-dot"></span> COMPUTER VISION · INDIAN SIGN LANGUAGE</div>
+          <h1>Breaking communication barriers <span>through sign language.</span></h1>
+          <p class="hero-lede">A bridge between gestures and words. SignBridge-AI recognizes Indian Sign Language and transforms signs into meaningful sentences and spoken audio.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#about">Explore project <span aria-hidden="true">↓</span></a><a class="button button-quiet" href="https://github.com/suthesi-ai/SignBridge-AI" target="_blank" rel="noreferrer"><span class="github-icon" aria-hidden="true">⌘</span> View GitHub <span aria-hidden="true">↗</span></a></div>
+          <div class="hero-proof"><div class="avatar-stack" aria-hidden="true"><span>ISL</span><span>AI</span><span>ML</span></div><span>Built for more accessible conversations</span></div>
+        </div>
+        <div class="hero-art reveal" aria-label="Illustration of a hand gesture connected to an AI recognition interface">
+          <div class="art-glow"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="art-panel panel-top"><span class="live-dot"></span> LIVE LANDMARK TRACKING <span class="panel-value">ACTIVE</span></div>
+          <div class="hand-wrap"><img src="assets/gesture.svg" alt="Illustrated open hand with tracking landmarks" class="gesture-art"><span class="scan-line"></span></div>
+          <div class="landmark l1"></div><div class="landmark l2"></div><div class="landmark l3"></div><div class="landmark l4"></div>
+          <div class="art-panel panel-bottom"><div class="recognition-icon">✳</div><div><small>RECOGNIZED SIGN</small><strong>Namaste <span>↗</span></strong></div><div class="confidence"><b>98%</b><span>confidence</span></div></div>
+          <div class="floating-chip chip-a"><span>⌁</span> Pose detected</div><div class="floating-chip chip-b"><span>✦</span> ISL model</div>
+        </div>
+      </div>
+      <div class="hero-bottom wrap"><span>GESTURE → LANGUAGE → CONNECTION</span><span class="scroll-note">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></span></div>
+    </section>
+    <section class="section about-section" id="about"><div class="wrap about-grid">
+      <div class="section-intro reveal"><div class="eyebrow">01 / THE PURPOSE</div><h2>Technology that <span>listens with its eyes.</span></h2></div>
+      <div class="about-content reveal"><p class="about-lede">Communication should never be limited by the way we speak.</p><p>SignBridge-AI explores how computer vision and machine learning can make Indian Sign Language easier to understand in everyday interactions. It reads hand gestures and body cues from video, classifies signs, and brings them together as sentences that can be read or heard.</p><p>By turning visual language into accessible text and speech, the project aims to make conversations more inclusive—one gesture at a time.</p><div class="about-stat-row"><div><strong>01</strong><span>Gesture in</span></div><i></i><div><strong>∞</strong><span>Ways to connect</span></div></div></div>
+    </div></section>
+    <section class="section features-section" id="features"><div class="wrap"><div class="section-heading reveal"><div><div class="eyebrow">02 / CAPABILITIES</div><h2>Every sign, <span>understood.</span></h2></div><p>A thoughtful recognition pipeline that turns movement into meaning.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card reveal"><div class="feature-icon">⌖</div><span class="card-index">01</span><h3>Hand landmark extraction</h3><p>Maps key points on the hand to capture the shape and position of each gesture.</p><div class="mini-visual hand-points" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+        <article class="feature-card reveal"><div class="feature-icon">◎</div><span class="card-index">02</span><h3>MediaPipe hand tracking</h3><p>Tracks hand movement across video frames for consistent, real-time gesture input.</p><div class="mini-visual track-lines" aria-hidden="true"><i></i><i></i><i></i><i></i></div></article>
+        <article class="feature-card reveal"><div class="feature-icon">⌁</div><span class="card-index">03</span><h3>Upper body pose features</h3><p>Adds body position and pose context to support more expressive recognition.</p><div class="mini-visual pose-lines" aria-hidden="true"><i></i><i></i><i></i><i></i></div></article>
+        <article class="feature-card reveal"><div class="feature-icon">✳</div><span class="card-index">04</span><h3>Machine learning classification</h3><p>Classifies extracted features into signs using a trained machine learning model.</p><div class="mini-visual bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+        <article class="feature-card reveal"><div class="feature-icon">↗</div><span class="card-index">05</span><h3>Sentence generation</h3><p>Combines recognized signs into clear, readable phrases and sentences.</p><div class="mini-visual sentence-visual" aria-hidden="true"><span></span><span></span><span></span></div></article>
+        <article class="feature-card reveal"><div class="feature-icon">◖</div><span class="card-index">06</span><h3>Text-to-speech conversion</h3><p>Gives generated sentences a voice, helping conversations flow both ways.</p><div class="mini-visual soundwave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+      </div>
+    </div></section>
+    <section class="section stack-section"><div class="wrap stack-layout"><div class="section-intro reveal"><div class="eyebrow">03 / THE TOOLKIT</div><h2>Built with a <span>practical stack.</span></h2><p>Reliable tools for computer vision, model development, and a clean web experience.</p></div><div class="stack-list reveal" aria-label="Technology stack"><span>Python</span><span>Flask</span><span>OpenCV</span><span>MediaPipe</span><span>NumPy</span><span>Pandas</span><span>Scikit-learn</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div></section>
+    <section class="section workflow-section" id="workflow"><div class="wrap"><div class="section-heading reveal"><div><div class="eyebrow">04 / THE PROCESS</div><h2>From movement <span>to meaning.</span></h2></div><p>Each stage builds on the last to create an accessible conversation.</p></div><div class="workflow" aria-label="Sign recognition workflow"><div class="workflow-line"><span></span></div><article class="step reveal"><span class="step-number">01</span><div class="step-icon">▣</div><h3>Video input</h3><p>Capture a sign through video</p></article><article class="step reveal"><span class="step-number">02</span><div class="step-icon">⌖</div><h3>Landmark extraction</h3><p>Locate hands and body pose</p></article><article class="step reveal"><span class="step-number">03</span><div class="step-icon">✳</div><h3>Sign recognition</h3><p>Classify movement as a sign</p></article><article class="step reveal"><span class="step-number">04</span><div class="step-icon">↗</div><h3>Sentence generation</h3><p>Build a readable sentence</p></article><article class="step reveal"><span class="step-number">05</span><div class="step-icon">◖</div><h3>Text-to-speech</h3><p>Speak the message aloud</p></article></div></div></section>
+    <section class="section gallery-section" id="gallery"><div class="wrap"><div class="section-heading reveal"><div><div class="eyebrow">05 / PROJECT GALLERY</div><h2>A closer look at <span>the project.</span></h2></div><p>Space for the real interface, model outputs, and project moments.</p></div><div class="gallery-grid"><article class="gallery-card gallery-large reveal"><div class="gallery-placeholder ui-placeholder"><div class="placeholder-toolbar"><i></i><i></i><i></i><span>SignBridge · Recognition studio</span></div><div class="placeholder-ui"><div class="ui-sidebar"><b></b><i></i><i></i><i></i></div><div class="ui-main"><div class="ui-title"></div><div class="ui-video"><span>＋</span></div><div class="ui-caption"></div></div></div></div><div class="gallery-caption"><div><span>SCREENSHOT 01</span><h3>Recognition interface</h3></div><span class="placeholder-tag">ADD SCREENSHOT</span></div></article><article class="gallery-card reveal"><div class="gallery-placeholder model-placeholder"><span class="placeholder-orbit"></span><div class="model-points"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="model-label">MODEL OUTPUT</span></div><div class="gallery-caption"><div><span>SCREENSHOT 02</span><h3>Gesture landmarks</h3></div><span class="placeholder-tag">ADD SCREENSHOT</span></div></article><article class="gallery-card reveal"><div class="gallery-placeholder sentence-placeholder"><span class="sentence-mark">“</span><div class="sentence-line"></div><div class="sentence-line short"></div><div class="sentence-audio"><span>◖</span><i></i><i></i><i></i><i></i><i></i></div><span class="sentence-label">SENTENCE + AUDIO</span></div><div class="gallery-caption"><div><span>SCREENSHOT 03</span><h3>Generated sentence</h3></div><span class="placeholder-tag">ADD SCREENSHOT</span></div></article></div></div></section>
+    <section class="section developer-section"><div class="wrap developer-card reveal"><div class="developer-orb" aria-hidden="true">S<span>.</span></div><div class="developer-info"><div class="eyebrow">06 / THE DEVELOPER</div><h2>Suthesi</h2><p>AI &amp; ML Engineer</p></div><div class="developer-note">Building thoughtful AI experiences<br>for a more connected world.</div><div class="developer-links"><a href="https://github.com/suthesi-ai" target="_blank" rel="noreferrer">GitHub profile <span>↗</span></a><a href="https://github.com/suthesi-ai/SignBridge-AI" target="_blank" rel="noreferrer">Project repository <span>↗</span></a></div></div></section>
+    <section class="closing-cta"><div class="wrap closing-inner reveal"><div class="eyebrow"><span class="pulse-dot"></span> EVERY GESTURE HAS SOMETHING TO SAY</div><h2>Let’s make room for <span>every voice.</span></h2><a class="button button-primary" href="https://github.com/suthesi-ai/SignBridge-AI" target="_blank" rel="noreferrer">Explore the project <span>↗</span></a></div></section>
+  </main>
+  <footer class="footer"><div class="wrap footer-main"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">S<span>+</span></span><span>SignBridge<span class="brand-ai">-AI</span></span></a><p>Bridging gestures, language, and people.</p><a class="footer-github" href="https://github.com/suthesi-ai/SignBridge-AI" target="_blank" rel="noreferrer">GitHub <span>↗</span></a></div><div class="wrap footer-bottom"><span>© <span id="year">2026</span> SignBridge-AI · Made for connection</span><nav aria-label="Footer navigation"><a href="#about">About</a><a href="#features">Features</a><a href="#workflow">How it works</a><a href="#gallery">Gallery</a></nav><a class="back-top" href="#home">Back to top ↑</a></div></footer>
+</body>
+</html>
